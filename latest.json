@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "notes": "### Nouveautés\n- Première version de Laurzya Drive : Proton Drive (bêta) et OneDrive apparaissent comme des dossiers normaux dans ton gestionnaire de fichiers.\n- Connexion automatique à l'ouverture de session, jetons chiffrés dans le trousseau du bureau.",
+  "notes_en": "### What's new\n- First version of Laurzya Drive: Proton Drive (beta) and OneDrive show up as normal folders in your file manager.\n- Automatic connection when you log in, tokens encrypted in the desktop keyring.",
+  "notes_es": "### Novedades\n- Primera versión de Laurzya Drive: Proton Drive (beta) y OneDrive aparecen como carpetas normales en tu gestor de archivos.\n- Conexión automática al iniciar sesión, tokens cifrados en el llavero del escritorio.",
+  "deb": {
+    "file": "1.0.0/laurzya-drive_1.0.0_amd64.deb",
+    "sha256": "8e73237d8acde780cdf8f7346b74e166ceb7b8722bbbec6223c2b59332ec0c42"
+  }
+}
