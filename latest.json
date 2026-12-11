@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1",
-  "notes": "### Correction\n- Proton Drive : après la mise à jour depuis la 1.1.0, l'ancienne surveillance restée en marche affichait l'erreur « didn't find section in config file ». Elle est maintenant remplacée automatiquement, et ton Proton Drive se synchronise normalement.",
-  "notes_en": "### Fix\n- Proton Drive: after updating from 1.1.0, the old background monitor still running showed the error “didn't find section in config file”. It is now replaced automatically and your Proton Drive syncs normally.",
-  "notes_es": "### Corrección\n- Proton Drive: tras actualizar desde la 1.1.0, la antigua vigilancia que seguía en marcha mostraba el error «didn't find section in config file». Ahora se reemplaza automáticamente y tu Proton Drive se sincroniza con normalidad.",
+  "version": "1.2.2",
+  "notes": "### Correction\n- Proton Drive : les fichiers ne se téléchargeaient pas (seuls les dossiers apparaissaient). C'est corrigé.\n- La raison d'un fichier pas encore synchronisé est maintenant affichée sur la carte et dans « Journal ».",
+  "notes_en": "### Fix\n- Proton Drive: files were not downloading (only folders appeared). Fixed.\n- The reason a file isn't synced yet is now shown on the card and in “Log”.",
+  "notes_es": "### Corrección\n- Proton Drive: los archivos no se descargaban (solo aparecían las carpetas). Corregido.\n- El motivo de un archivo aún sin sincronizar se muestra ahora en la tarjeta y en «Registro».",
   "deb": {
-    "file": "1.2.1/laurzya-drive_1.2.1_amd64.deb",
-    "sha256": "267f7e6505c810000384a687e78bb52950cb6b145afdf9a8d48be3f9583a8a8a"
+    "file": "1.2.2/laurzya-drive_1.2.2_amd64.deb",
+    "sha256": "8a4d5b6cb1b3c3d49f2654b77278473c4258e06dc50d02124c4fbb735c131a61"
   }
 }
