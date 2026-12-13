@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
-  "notes": "### Nouveautés\n- Laurzya Drive sait maintenant tourner sur FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- Sous Debian : rien ne change.",
-  "notes_en": "### What's new\n- Laurzya Drive now also runs on FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- On Debian: nothing changes.",
-  "notes_es": "### Novedades\n- Laurzya Drive ahora también funciona en FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- En Debian: nada cambia.",
+  "version": "1.4.1",
+  "notes": "### Nouveautés\n- Mise à jour plus sûre : le paquet est téléchargé dans un dossier privé, à ton nom seul.\n- FreeBSD : les dossiers se ferment proprement quand tu te déconnectes ; réglages FUSE plus propres et expliqués.",
+  "notes_en": "### What's new\n- Safer updates: the package is downloaded into a private folder only you can access.\n- FreeBSD: folders are closed cleanly when you log out; cleaner, explained FUSE settings.",
+  "notes_es": "### Novedades\n- Actualización más segura: el paquete se descarga en una carpeta privada solo tuya.\n- FreeBSD: las carpetas se cierran correctamente al cerrar sesión; ajustes FUSE más limpios y explicados.",
   "deb": {
-    "file": "1.4.0/laurzya-drive_1.4.0_amd64.deb",
-    "sha256": "a00196380feaeedf8853817dd3caf169278071970dafc02ee73732d274c7b9c3"
+    "file": "1.4.1/laurzya-drive_1.4.1_amd64.deb",
+    "sha256": "0853eabdca578a7e39b3b805399552f786c44cb14ed6d5a1d63d104ab2b6a16b"
   }
 }
