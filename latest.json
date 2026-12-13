@@ -1,10 +1,10 @@
 {
-  "version": "1.3.0",
-  "notes": "Nouveau : GitHub. Connecte ton compte par le navigateur (un code à taper), choisis tes dépôts : ils sont copiés dans ~/GitHub. Bouton « Récupérer » pour les nouveautés, « Envoyer mes changements » pour envoyer ton travail. Rien n'est envoyé tout seul.",
-  "notes_en": "New: GitHub. Connect your account in the browser (type a code), choose your repositories: they are copied to ~/GitHub. “Get” fetches new changes, “Send my changes” sends your work. Nothing is sent on its own.",
-  "notes_es": "Nuevo: GitHub. Conecta tu cuenta en el navegador (escribe un código) y elige tus repositorios: se copian en ~/GitHub. «Recibir» trae las novedades y «Enviar mis cambios» envía tu trabajo. No se envía nada solo.",
+  "version": "1.4.0",
+  "notes": "### Nouveautés\n- Laurzya Drive sait maintenant tourner sur FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- Sous Debian : rien ne change.",
+  "notes_en": "### What's new\n- Laurzya Drive now also runs on FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- On Debian: nothing changes.",
+  "notes_es": "### Novedades\n- Laurzya Drive ahora también funciona en FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- En Debian: nada cambia.",
   "deb": {
-    "file": "1.3.0/laurzya-drive_1.3.0_amd64.deb",
-    "sha256": "318b29b9a688442f28d96260f06b5c8f0de5ddc55cd3b3fac3f456da7a0f1c97"
+    "file": "1.4.0/laurzya-drive_1.4.0_amd64.deb",
+    "sha256": "a00196380feaeedf8853817dd3caf169278071970dafc02ee73732d274c7b9c3"
   }
 }
