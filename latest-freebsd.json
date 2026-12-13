@@ -1,0 +1,10 @@
+{
+  "version": "1.4.0",
+  "notes": "### Nouveautés\n- Laurzya Drive sait maintenant tourner sur FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- Sous Debian : rien ne change.",
+  "notes_en": "### What's new\n- Laurzya Drive now also runs on FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- On Debian: nothing changes.",
+  "notes_es": "### Novedades\n- Laurzya Drive ahora también funciona en FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- En Debian: nada cambia.",
+  "pkg": {
+    "file": "1.4.0/laurzya-drive-1.4.0-freebsd-amd64.pkg",
+    "sha256": "51d9c088935b90cafc1f0d4bacd0eb0d1fafeea56fad1e3db5240c3009449e31"
+  }
+}
