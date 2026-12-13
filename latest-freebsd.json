@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
-  "notes": "### Nouveautés\n- Laurzya Drive sait maintenant tourner sur FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- Sous Debian : rien ne change.",
-  "notes_en": "### What's new\n- Laurzya Drive now also runs on FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- On Debian: nothing changes.",
-  "notes_es": "### Novedades\n- Laurzya Drive ahora también funciona en FreeBSD 15.1 (OneDrive, Nextcloud, GitHub).\n- En Debian: nada cambia.",
+  "version": "1.4.2",
+  "notes": "### Nouveautés\n- Proton Drive arrive sur FreeBSD, avec l'outil officiel de Proton pour FreeBSD : ton dossier Proton est synchronisé toutes les 2 minutes, comme sous Debian.",
+  "notes_en": "### What's new\n- Proton Drive comes to FreeBSD, using Proton's official FreeBSD tool: your Proton folder is synced every 2 minutes, like on Debian.",
+  "notes_es": "### Novedades\n- Proton Drive llega a FreeBSD, con la herramienta oficial de Proton para FreeBSD: tu carpeta Proton se sincroniza cada 2 minutos, como en Debian.",
   "pkg": {
-    "file": "1.4.0/laurzya-drive-1.4.0-freebsd-amd64.pkg",
-    "sha256": "51d9c088935b90cafc1f0d4bacd0eb0d1fafeea56fad1e3db5240c3009449e31"
+    "file": "1.4.2/laurzya-drive-1.4.2-freebsd-amd64.pkg",
+    "sha256": "0642cc546a1c2dbad74569b228e40968f3d1a41821239fdef1be99a593c5433b"
   }
 }
