@@ -1,10 +1,10 @@
 {
-  "version": "1.4.1",
-  "notes": "### Nouveautés\n- Mise à jour plus sûre : le paquet est téléchargé dans un dossier privé, à ton nom seul.\n- FreeBSD : les dossiers se ferment proprement quand tu te déconnectes ; réglages FUSE plus propres et expliqués.",
-  "notes_en": "### What's new\n- Safer updates: the package is downloaded into a private folder only you can access.\n- FreeBSD: folders are closed cleanly when you log out; cleaner, explained FUSE settings.",
-  "notes_es": "### Novedades\n- Actualización más segura: el paquete se descarga en una carpeta privada solo tuya.\n- FreeBSD: las carpetas se cierran correctamente al cerrar sesión; ajustes FUSE más limpios y explicados.",
+  "version": "1.4.3",
+  "notes": "### Nouveautés\n- Proton Drive arrive aussi sur FreeBSD (outil officiel de Proton).\n- Première connexion à Proton : une barre montre le téléchargement de l'outil officiel (environ 100 Mo).\n- Même numéro de version sur Debian et FreeBSD.",
+  "notes_en": "### What's new\n- Proton Drive now also works on FreeBSD (Proton's official tool).\n- First Proton sign-in: a progress bar shows the download of the official tool (about 100 MB).\n- Same version number on Debian and FreeBSD.",
+  "notes_es": "### Novedades\n- Proton Drive llega también a FreeBSD (herramienta oficial de Proton).\n- Primera conexión a Proton: una barra muestra la descarga de la herramienta oficial (unos 100 MB).\n- Mismo número de versión en Debian y FreeBSD.",
   "deb": {
-    "file": "1.4.1/laurzya-drive_1.4.1_amd64.deb",
-    "sha256": "0853eabdca578a7e39b3b805399552f786c44cb14ed6d5a1d63d104ab2b6a16b"
+    "file": "1.4.3/laurzya-drive_1.4.3_amd64.deb",
+    "sha256": "e1149386256b7cba101ad74e1a128850809f9944de54324f46985f630ed991cd"
   }
 }
