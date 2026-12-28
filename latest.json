@@ -1,0 +1,18 @@
+{
+  "version": "1.4.4",
+  "notes": "### Nouveautés\n- L'éditeur affiché dans les informations de l'application est maintenant « Laurzya » partout.",
+  "notes_en": "### What’s new\n- The publisher shown in the application details is now “Laurzya” everywhere.",
+  "notes_es": "### Novedades\n- El editor que aparece en los datos de la aplicación es ahora «Laurzya» en todas partes.",
+  "deb": {
+    "file": "1.4.4/laurzya-drive_1.4.4_amd64.deb",
+    "sha256": "15ba7d1547e62d55ad65baa08827587275aa93539b176bdbb713c13eaec7c297"
+  },
+  "rpm": {
+    "file": "1.4.4/laurzya-drive-1.4.4-1.x86_64.rpm",
+    "sha256": "94031108e2cf4ce702dc5f89c905bc7aebb1e44d8de8f8514ea8177efb9d3c66"
+  },
+  "dmg": {
+    "file": "1.4.4/laurzya-drive_1.4.4_universal.dmg",
+    "sha256": "79d0f2947756065dea8a872b68bb22ee68aa6463045d3624c600034a3adc74e8"
+  }
+}

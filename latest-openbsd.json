@@ -1,0 +1,10 @@
+{
+  "version": "1.4.5",
+  "notes": "### Nouveautés\n- OneDrive et Nextcloud : un dossier fermé, comme un coffre-fort verrouillé, ne bloque plus la synchronisation.\n- Proton Drive : la place libre est vérifiée avant de télécharger.\n- « Redémarrer » rouvre bien l’appli après une mise à jour.",
+  "notes_en": "### What’s new\n- OneDrive and Nextcloud: a closed folder, such as a locked vault, no longer blocks the sync.\n- Proton Drive: free space is checked before downloading.\n- “Restart” now reopens the app after an update.",
+  "notes_es": "### Novedades\n- OneDrive y Nextcloud: una carpeta cerrada, como una caja fuerte bloqueada, ya no bloquea la sincronización.\n- Proton Drive: se comprueba el espacio libre antes de descargar.\n- «Reiniciar» vuelve a abrir la aplicación tras una actualización.",
+  "tgz": {
+    "file": "1.4.5/laurzya-drive-1.4.5.tgz",
+    "sha256": "811d7ebfcfcf6ca5a0453acd93b6d963762463a4612b14c075bae562465bd7fa"
+  }
+}

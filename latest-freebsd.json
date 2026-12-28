@@ -1,0 +1,10 @@
+{
+  "version": "1.4.5",
+  "notes": "### Nouveautés\n- Proton Drive : la place libre est vérifiée avant de télécharger.",
+  "notes_en": "### What’s new\n- Proton Drive: free space is checked before downloading.",
+  "notes_es": "### Novedades\n- Proton Drive: se comprueba el espacio libre antes de descargar.",
+  "pkg": {
+    "file": "1.4.5/laurzya-drive-1.4.5-freebsd-amd64.pkg",
+    "sha256": "e9618f3425a26baf78c44b351656813c1d6297226658cb29122758ff48c56bbe"
+  }
+}
