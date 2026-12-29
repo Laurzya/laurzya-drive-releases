@@ -1,10 +1,10 @@
 {
-  "version": "1.4.6",
-  "notes": "### Nouveautés\n- OneDrive : tes fichiers sont maintenant bien copiés, même si un dossier refuse de s’ouvrir.\n- « Synchronisé en partie » s’affiche quand quelque chose est laissé de côté.",
-  "notes_en": "### What’s new\n- OneDrive: your files are now really copied, even if one folder refuses to open.\n- “Partly synced” is shown when something is skipped.",
-  "notes_es": "### Novedades\n- OneDrive: tus archivos ahora se copian bien, aunque una carpeta no se pueda abrir.\n- Se muestra «Sincronizado en parte» cuando algo se omite.",
+  "version": "1.4.7",
+  "notes": "### Réparé\n- La fenêtre ne se fige plus et ne plante plus quand il faut beaucoup de mémoire, ni dans une machine virtuelle sans carte graphique.\n- L'application répond aussi pendant une animation.",
+  "notes_en": "### Fixed\n- The window no longer freezes or crashes when a lot of memory is needed, nor in a virtual machine without a graphics card.\n- The app also responds during an animation.",
+  "notes_es": "### Corregido\n- La ventana ya no se congela ni falla cuando hace falta mucha memoria, ni en una máquina virtual sin tarjeta gráfica.\n- La aplicación también responde durante una animación.",
   "tgz": {
-    "file": "1.4.6/laurzya-drive-1.4.6.tgz",
-    "sha256": "eab6551461697c55ddd928ac826fab910bbbbc038b9ebc60824cf78dfe3eb343"
+    "file": "1.4.7/laurzya-drive-1.4.7.tgz",
+    "sha256": "964b502b0adcfc787b1f744108284b5301e01dcf2bdfb6b6274a575966e072d6"
   }
 }
